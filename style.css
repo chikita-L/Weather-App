@@ -1,0 +1,335 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+/* Main Heading */
+body > h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* Subtitle */
+body > h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #cbd5e1;
+}
+
+/* Weather Container */
+.weather-container {
+    width: 350px;
+    max-width: 100%;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* City Name */
+.weather-container h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* Temperature */
+.weather-container h1 {
+    font-size: 55px;
+    color: #ffd166;
+    margin-bottom: 15px;
+}
+
+/* Weather Description */
+#description {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #e2e8f0;
+}
+
+/* Weather Details */
+.weather-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.weather-details p {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 12px 8px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ffd166;
+    color: #141e30;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffb703;
+    transform: scale(1.05);
+}
+
+/* Mobile Responsive */
+@media (max-width: 400px) {
+    body > h1 {
+        font-size: 27px;
+    }
+
+    .weather-container {
+        padding: 25px 15px;
+    }
+
+    .weather-details p {
+        font-size: 12px;
+    }
+}
+
+
+.forecast-container {
+    width: 100%;
+    max-width: 850px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.forecast-container h2 {
+    margin-bottom: 25px;
+    color: white;
+}
+
+.forecast-cards {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.forecast-card {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 20px 15px;
+    border-radius: 15px;
+    width: 145px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.forecast-card h3 {
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.forecast-card p {
+    margin: 8px 0;
+    color: #e2e8f0;
+}
+
+
+.ai-container {
+    width: 350px;
+    max-width: 100%;
+    margin-top: 35px;
+    padding: 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+}
+
+.ai-container h2 {
+    color: #ffd166;
+    margin-bottom: 20px;
+}
+
+#ai-message {
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.search-container input {
+    padding: 13px;
+    width: 65%;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+.search-container button {
+    padding: 13px 18px;
+    border: none;
+    border-radius: 25px;
+    background: #ffd166;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 400px) {
+    .search-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-container input,
+    .search-container button {
+        width: 100%;
+    }
+}
+
+
+.weather-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.weather-details p {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 14px;
+    border-radius: 12px;
+    color: white;
+}
+
+
+/* Chatbot Container */
+
+.chatbot-container {
+    width: 400px;
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.chatbot-container h2 {
+    color: #ffd166;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Chat Messages */
+
+.chat-messages {
+    height: 250px;
+    overflow-y: auto;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* Bot Message */
+
+.bot-message {
+    background: #334e68;
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    max-width: 85%;
+    line-height: 1.5;
+}
+
+/* User Message */
+
+.user-message {
+    background: #ffd166;
+    color: #141e30;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 12px 0 12px auto;
+    max-width: 85%;
+    line-height: 1.5;
+}
+
+/* Chat Input */
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.chat-input button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    background: #ffd166;
+    color: #141e30;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.chat-input button:hover {
+    background: #ffb703;
+}
+
+@media (max-width: 450px) {
+    .chatbot-container {
+        padding: 15px;
+    }
+}
+
+
+
+.forecast-card h1 {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.forecast-card {
+    transition: 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.22);
+}

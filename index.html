@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Weather App - Solapur</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🌦️ AI Weather App</h1>
+
+    <!-- <h2>Weather</h2> -->
+
+
+<div class="search-container">
+
+    <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city name..."
+    >
+
+    <button id="searchCityBtn">
+        Search City
+    </button>
+
+</div>
+
+
+    <div class="weather-container">
+
+        <h2 id="city">Solapur</h2>
+
+        <h1 id="temperature">-- °C</h1>
+
+        <p id="description">Loading weather...</p>
+
+        <div class="weather-details">
+
+
+<p>Feels Like: <span id="feelsLike">--</span></p>
+
+<p>Precipitation: <span id="precipitation">--</span></p>
+
+<p>Day/Night: <span id="dayNight">--</span></p>
+
+            <p>Humidity: <span id="humidity">--</span></p>
+
+            <p>Wind Speed: <span id="wind">--</span></p>
+        </div>
+
+        <button id="getWeather">Get Weather</button>
+
+    </div>
+
+
+<div class="forecast-container">
+
+    <h2>5-Day Weather Forecast</h2>
+
+    <div id="forecast" class="forecast-cards">
+
+        <!-- Forecast cards will appear here -->
+
+    </div>
+
+</div>
+
+
+<div class="ai-container">
+
+    <h2>🤖 AI Weather Assistant</h2>
+
+    <p id="ai-message">
+        Click below to get weather advice!
+    </p>
+
+    <button onclick="getAIAdvice()">
+        Ask AI Assistant
+    </button>
+
+
+<!-- Weather Chatbot -->
+
+<div class="chatbot-container">
+
+    <h2>🤖 Weather Chatbot</h2>
+
+    <div id="chatMessages" class="chat-messages">
+
+        <div class="bot-message">
+            Hello! 👋 I am your Weather Assistant.
+            Ask me anything about the weather!
+        </div>
+
+    </div>
+
+    <div class="chat-input">
+
+        <input
+            type="text"
+            id="chatInput"
+            placeholder="Ask about weather..."
+        >
+
+        <button id="sendMessage">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+
+</div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
